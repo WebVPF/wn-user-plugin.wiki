@@ -1,1 +1,0 @@
-[Winter.User](https://github.com/wintercms/wn-user-plugin)
