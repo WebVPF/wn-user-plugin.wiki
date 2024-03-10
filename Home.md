@@ -1,1 +1,2 @@
-Welcome to the wn-user-plugin wiki!
+Front-end user management for Winter CMS.
+
